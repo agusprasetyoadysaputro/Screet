@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beranda - Profil</title>
+    {% load static %}
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="{% static 'css/style.css' %}" rel="stylesheet">
+</head>
+<body>
+    <div class="container-main">
+        <!-- Header -->
+        <div class="header">
+            <h1>Sugeng rawuh
+            </h1>
+            <p>Aplikasi Profil Django</p>
+        </div>
+        
+        <!-- Content -->
+        <div class="content">
+            <p style="font-size: 1.1em; color: #333; margin-bottom: 30px;">
+                Ini adalah halaman utama aplikasi profil Django Anda. Kelola data dan informasi dengan mudah.
+            </p>
+            
+            <!-- Cards -->
+            <div class="card-container">
+                <div class="card-item">
+                    <div>🏠</div>
+                    <h3>Beranda</h3>
+                    <p>Halaman utama aplikasi Anda</p>
+                </div>
+                
+                <div class="card-item">
+                    <div>⚙️</div>
+                    <h3>Pengaturan</h3>
+                    <p>Sesuaikan preferensi aplikasi</p>
+                </div>
+                
+                <div class="card-item">
+                    <div>👤</div>
+                    <h3>Profil</h3>
+                    <p>Kelola data profil Anda</p>
+                </div>
+                
+                <div class="card-item" onclick="window.location.href='/kontak';" style="cursor: pointer;">
+                    <div>📞</div>
+                    <h3>Kontak</h3>
+                    <p>Hubungi kami untuk bantuan</p>
+                </div>
+            </div>
+            
+            <!-- Button -->
+            <div style="text-align: center; margin-top: 40px;">
+                <a href="/kontak" class="btn-custom">Mulai Sekarang</a>
+            </div>
+        </div>
+        
+        <!-- Footer -->
+        <div class="footer">
+            <p>&copy; 2026 Aplikasi Profil. Semua hak dilindungi.</p>
+        </div>
+    </div>
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
